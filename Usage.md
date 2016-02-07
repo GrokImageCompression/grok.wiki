@@ -1,5 +1,3 @@
-# Ronin Usage
-
 ## Compression
 
 ### `opj_compress` ....
