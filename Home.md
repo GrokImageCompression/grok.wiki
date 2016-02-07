@@ -1,8 +1,10 @@
-# Ronin - high performance open source JPEG 2000 toolkit
+# Ronin Usage
 
-## Usage
+## Compression
 
-### opj_compress ....
+### `opj_compress` ....
+
+This program reads in an image of a certain type and converts it to a JPEG 2000 file. `opj_compress` command line options are listed below:
 
 ####  `-i <file>`
 
@@ -143,6 +145,65 @@ Print a help message and exit.
     No offset of the origin of the tiles
     Reversible DWT 5-3
 
+## Decompression
+
+## opj_decompress ...
+
+This program reads in a jpeg2000 image and converts it to another image type.
+Valid input image extensions are .j2k, .jp2, .j2c, .jpt
+Valid output image extensions are .bmp, .pgm, .pgx, .png, .pnm, .ppm, .raw, .tga, .tif . For PNG resp. TIF it needs libpng resp. libtiff .
+
+#### -i <file>
+
+Input file. Either this argument or the -ImgDir argument described below is required. Valid input image extensions are J2K, JP2, JPC, JPT. When using this option output file must be specified using -o.
+
+####   -o <file>
+
+Output file. Required when using -i option. Currently accepts BMP, TIF, RAW, TGA, PGM, PPM, PNM and PGX files. Binary data is written to the file (not ascii). If a PGX filename is given, there will be as many output files as there are components: an indice starting from 0 will then be appended to the output filename, just before the "pgx" extension. If a PGM filename is given and there are more than one component, only the first component will be written to the file.
+
+####   -ImgDir <directory_path>
+
+Path to the folder where the compressed images are stored. Either this argument or the -i argument described above is required. When Image files are in the same directory as the executable it can be indicated by a dot "." argument. When using this option, output format must be specified using -OutFor. The output images are saved in the same folder.
+
+####   -OutFor <format>
+
+Output format used to decompress the codestreams read from the directory specified with -ImgDir. Required when -ImgDir option is used. Currently accepts TIF, RAW, TGA, PGM, PPM, PNM, PGX and BMP format.
+
+####   -r <reduce factor>
+
+Reduce factor. Set the number of highest resolution levels to be discarded. The image resolution is effectively divided by 2 to the power of the number of discarded levels. The reduce factor is limited by the smallest total number of decomposition levels among tiles.
+
+####   -l <layer number>
+
+Layer number. Set the maximum number of quality layers to decode. If there are less quality layers than the specified number, all the quality layers are decoded.
+
+####   -d <x0,y0,x1,y1>
+
+Decoding area. Set the decoded area. By default all the image is decoded.
+
+####   -t <tile_number>
+
+Tile number. Set the tile number of the decoded tile. Follow the JPEG2000 convention from left-up to right-bottom. By default all tiles are decoded.
+
+####   -p <comp 0 precision>[C|S][,<comp 1 precision>[C|S][,...]]
+
+Force the precision (bit depth) of components. There shall be at least 1 value. Theres no limit on the number of values (comma separated, last values ignored if too much values). If there are less values than components, the last value is used for remaining components. If 'C' is specified (default), values are clipped. If 'S' is specified, values are scaled. A 0 value can be specified (meaning original bit depth).
+
+####   -force-rgb
+
+Force output image colorspace to RGB.
+
+####   -upsample
+
+Downsampled components will be upsampled to image size.
+
+####   -split-pnm
+
+Split output components to different files when writing to PNM.
+
+####  -h 
+
+Print a help message and exit.
 
 
 
