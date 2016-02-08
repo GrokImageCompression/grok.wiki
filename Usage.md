@@ -46,7 +46,7 @@ Code-block size. The dimension must respect the constraint defined in the JPEG-2
 
 ####  `-c [<prec width>,<prec height>],[<prec width>,<prec height>],...`
 
-Precinct size. Values specified must be power of 2. Multiple records may be supplied, in which case the first record refers to the highest resolution level and subsequent records to lower resolution levels. The last specified record is right-shifted for each remaining lower resolution levels. Default: 215x215 at each resolution.
+Precinct size. Values specified must be power of 2. Multiple records may be supplied, in which case the first record refers to the highest resolution level and subsequent records to lower resolution levels. The last specified record is right-shifted for each remaining lower resolution levels. Default: `2^15x2^15` at each resolution.
 
 ####  `-t <tile width>,<tile height>`
 
@@ -62,11 +62,31 @@ Progression order. The five progression orders are : LRCP, RLCP, RPCL, PCRL and 
 
 ####  `-cinema2K <24|48>`
 
-Cinema2K profile.This option generates a codestream compliant to the Digital cinema specifications for a 2K resolution content. The value given is the frame rate which can be 24 or 48 fps. The main specifications of the JPEG Profile-3 (2K Digital Cinema Profile) are * Image size = 2048 x 1080 (at least one of the dimensions should match 2048 x 1080) * Single tile * Wavelet transform levels = Maximum of 5 * Wavelet filter = 9-7 filter * Codeblock size = 32 x 32 * Precinct size = 128 x 128 (Lowest frequency subband), 256 x 256 (other subbands) * Maximum Bit rate for entire frame = 1302083 bytes for 24 fps, 651041 bytes for 48fps * Maximum Bit rate for each color component= 1041666 bytes for 24 fps, 520833 bytes for 48fps * Tile parts = 3; Each tile part contains data necessary to decompress one 2K color component * 12 bits per component.
+Cinema2K profile.This option generates a codestream compliant to the Digital cinema specifications for a 2K resolution content. The value given is the frame rate which can be 24 or 48 fps. The main specifications of the JPEG Profile-3 (2K Digital Cinema Profile) are:
+
+* Image size = 2048 x 1080 (at least one of the dimensions should match 2048 x 1080)
+* Single tile * Wavelet transform levels = Maximum of 5
+* Wavelet filter = 9-7 filter
+* Codeblock size = 32 x 32
+* Precinct size = 128 x 128 (Lowest frequency subband), 256 x 256 (other subbands)
+* Maximum Bit rate for entire frame = 1302083 bytes for 24 fps, 651041 bytes for 48fps
+* Maximum Bit rate for each color component= 1041666 bytes for 24 fps, 520833 bytes for 48fps
+* Tile parts = 3; Each tile part contains data necessary to decompress one 2K color component
+* 12 bits per component.
 
 ####  -cinema4K
 
-Cinema4K profile. This option generates a codestream compliant to the Digital cinema specifications for a 4K resolution content. The value for frame rate should not be specified. Value is initialized to 24fps. The main specifications of the JPEG Profile-4 (4K Digital Cinema Profile) are * Image size = 4096 x 2160 (at least one of the dimensions must match 4096 x 2160) * Single tile * Wavelet transform levels = Maximum of 6 and mininum of 1 * Wavelet filter = 9-7 filter * Codeblock size = 32 x 32 * Precinct size = 128 x 128 (Lowest frequency subband), 256 x 256 (other subbands) * Maximum Bit rate for entire frame = 1302083 bytes for 24 fps * Maximum Bit rate for each color component= 1041666 bytes for 24 fps * Tile parts = 6; Each of first 3 tile parts contains data necessary to decompress one 2K color component, and each of last 3 tile parts contains data necessary to decompress one 4K color component. * 12 bits per component
+Cinema4K profile. This option generates a codestream compliant to the Digital cinema specifications for a 4K resolution content. The value for frame rate should not be specified. Value is initialized to 24fps. The main specifications of the JPEG Profile-4 (4K Digital Cinema Profile) are
+
+* Image size = 4096 x 2160 (at least one of the dimensions must match 4096 x 2160)
+* Single tile * Wavelet transform levels = Maximum of 6 and mininum of 1
+* Wavelet filter = 9-7 filter
+* Codeblock size = 32 x 32
+* Precinct size = 128 x 128 (Lowest frequency subband), 256 x 256 (other subbands)
+* Maximum Bit rate for entire frame = 1302083 bytes for 24 fps
+* Maximum Bit rate for each color component= 1041666 bytes for 24 fps
+* Tile parts = 6; Each of first 3 tile parts contains data necessary to decompress one 2K color component, and each of last 3 tile parts contains data necessary to decompress one 4K color component.
+* 12 bits per component
 
 ####  `-POC T<tile number>=<res num start>,<comp num start>,<layer num end>,<res num end>,<comp num end>,<progression order>` 
 
@@ -78,7 +98,7 @@ Example:
 
 ####  `-s <subX,subY>`
 
-Subsampling factor in X and Y direction, for all components. Currently, this option only enlarges the image canevas and does not not actually reduce the image size. Value higher than 2 can be a source of error ! Default: no subsampling.
+Subsampling factor in X and Y direction, for all components. Currently, this option only enlarges the image canvas and does not not actually reduce the image size. Value higher than 2 can be a source of error ! Default: no subsampling.
 
 ####  `-SOP`
 
@@ -90,14 +110,25 @@ EPH marker after each packet header. This option offers the possibility to add a
 
 ####  `-M <key value>`
 
-Switch modes. This option offers the possibility to use a mode switch during the encoding process. There are 6 modes switches: * BYPASS(LAZY) [1] * RESET [2] * RESTART(TERMALL) [4] * VSC [8] * ERTERM(SEGTERM) [16] * SEGMARK(SEGSYM)] [32] For several mode switch you have to add the value between []. Default: no mode switch.
+Switch modes. This option offers the possibility to use a mode switch during the encoding process. There are 6 modes switches:
+* BYPASS(LAZY) [1]
+* RESET [2]
+* RESTART(TERMALL) [4]
+* VSC [8] 
+* ERTERM(SEGTERM) [16] 
+* SEGMARK(SEGSYM) [32] 
+
+If more than one mode switch is used, the value between [] must be added. 
+Default: no mode switch.
 
     Example : RESTART(4) + RESET(2) + SEGMARK(32) => -M 38
 
 
 ####  `-ROI c=<component index>,U=<upshifting value>`
 
-Quantization indices upshifted for a component. Warning: This option does not implement the usual ROI (Region of Interest). It should be understood as a "Component of Interest". It offers the possibility to upshift the value of a component during quantization step. The value after c= is the component number [0, 1, 2, ...] and the value after U= is the value of upshifting. U must be in the range [0, 37].
+Quantization indices upshifted for a component. 
+
+Warning: This option does not implement the usual ROI (Region of Interest). It should be understood as a "Component of Interest". It offers the possibility to upshift the value of a component during quantization step. The value after c= is the component number [0, 1, 2, ...] and the value after U= is the value of upshifting. U must be in the range [0, 37].
 
 ####   `-d <off_X,off_Y>`
 
