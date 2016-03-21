@@ -1,6 +1,6 @@
 ## Compression
 
-Warning: RESET and BYPASS encode modes are broken at the moment. Please do not use these encode modes.
+**Warning: RESET and BYPASS encode modes are broken at the moment. Please do not use these encode modes.**
 
 ### `opj_compress` ....
 
