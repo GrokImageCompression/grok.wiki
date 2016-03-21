@@ -1,5 +1,7 @@
 ## Compression
 
+Warning: RESET and BYPASS encode modes are broken at the moment. Please do not use these encode modes.
+
 ### `opj_compress` ....
 
 This program reads in an image of a certain type and converts it to a JPEG 2000 file. `opj_compress` command line options are listed below:
