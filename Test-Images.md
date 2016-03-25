@@ -25,8 +25,8 @@ http://marsoweb.nas.nasa.gov/HiRISE/hirise_images/
 
 On the site, there is a grid of images at the bottom:
 
-# select an image: this will launch a viewer in a second browser window
-# choose "Full Scale" to download image
+* select an image: this will launch a viewer in a second browser window
+* choose "Full Scale" to download image
 
 It is also possible to get a direct link to an image.
 
