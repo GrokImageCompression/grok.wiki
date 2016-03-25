@@ -13,6 +13,6 @@ Type "S2A" in the search area and you'll see lots of products with names like S2
 ### Pleides
 
 http://www.geo-airbusds.com/en/23-sample-imagery
-Bigger dimension than S-2. Also 12 bit, with 2048x2048 tiles
+Larger image dimensions than S-2. Also 12 bit, with 2048x2048 tiles
 
 Search **Optical Imagery/Pleides/ JPEG 2000**
