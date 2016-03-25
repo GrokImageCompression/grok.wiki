@@ -16,3 +16,12 @@ http://www.geo-airbusds.com/en/23-sample-imagery
 Larger image dimensions than S-2. Also 12 bit, with 2048x2048 tiles
 
 Search **Optical Imagery/Pleides/ JPEG 2000**
+
+### HiRISE
+
+NASA has an online image viewer for HiRISE JP2 images:
+
+http://marsoweb.nas.nasa.gov/HiRISE/hirise_images/
+
+On the site, there is a grid of images at the bottom: click an image and another browser will
+launch to view that image and allow you to download it to your machine.
