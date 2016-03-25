@@ -23,5 +23,7 @@ NASA has an online image viewer for HiRISE JP2 images:
 
 http://marsoweb.nas.nasa.gov/HiRISE/hirise_images/
 
-On the site, there is a grid of images at the bottom: click an image and another browser will
-launch to view that image and allow you to download it to your machine.
+On the site, there is a grid of images at the bottom:
+
+# select an image: this will launch a viewer in a second browser window
+# choose "Full Scale" to download image
