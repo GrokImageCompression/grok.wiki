@@ -8,7 +8,7 @@ Resolution Up to 10980x10980 images, 12 bit, with 2048x2048 tiles
 
 For Sentinel2, you can log in as guest:guest,
 
-Type "S2A" in the search area and you'll see lots of products with names like S2A_OPER_PRD_MSIL1C_PDMC_xxxx . They contain .jp2 files. You'll find the .jp2 in the GRANULE//IMG_DATA subdirectories
+Type "S2A" in the search area and you'll see lots of products with names like **S2A_OPER_PRD_MSIL1C_PDMC_xxxx** . They contain .jp2 files. You'll find the .jp2 in the **GRANULE//IMG_DATA** subdirectories
 
 ### Pleides
 
