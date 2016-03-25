@@ -30,5 +30,5 @@ On the site, there is a grid of images at the bottom:
 
 It is also possible to get a direct link to an image.
 
-Example (1.3 GB single tile image)
-http://hirise-pds.lpl.arizona.edu/download/PDS/RDR/ESP/ORB_011200_011299/ESP_011277_1825/ESP_011277_1825_RED.JP
+
+[Example (1.3 GB single tile image)](http://hirise-pds.lpl.arizona.edu/download/PDS/RDR/ESP/ORB_011200_011299/ESP_011277_1825/ESP_011277_1825_RED.JP)
