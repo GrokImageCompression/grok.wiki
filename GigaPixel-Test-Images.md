@@ -4,7 +4,7 @@
 
 https://scihub.copernicus.eu/s2/#/home
 
-Resolution Up to 10980x10980 images, 12 bit, with 2048x2048 tiles
+Resolution Up to 10980x10980 images, 15 bit, with 2048x2048 tiles
 
 For Sentinel2, you can log in as guest:guest,
 
