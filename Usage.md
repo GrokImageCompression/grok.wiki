@@ -152,12 +152,12 @@ If custom MCT, "-m" option has to be used (see below). By default, RGB->YCC conv
 
 Use array-based MCT, values are coma separated, line by line no specific separators between lines, no space allowed between values. If this option is used, it automatically sets "-mct" option to 2.
 
-####    `-Q <capture resolution X,capture resolution Y>
+####    `-Q <capture resolution X,capture resolution Y>`
 
 Capture resolution in double precision.
-These values will override the resolution stored in the input image, if present,  unless the special values <0,0> are passed in, in which case the image resolution will be used.
+These values will override the resolution stored in the input image, if present,  unless the special values `<0,0>` are passed in, in which case the image resolution will be used.
 
-####    `-Q <display resolution X,display resolution Y>
+####    `-Q <display resolution X,display resolution Y>`
 
 Capture resolution in double precision.
 
