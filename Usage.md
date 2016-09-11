@@ -155,11 +155,13 @@ Use array-based MCT, values are coma separated, line by line no specific separat
 ####    `-Q <capture resolution X,capture resolution Y>`
 
 Capture resolution in pixels/metre, in double precision.
-These values will override the resolution stored in the input image, if present,  unless the special values `<0,0>` are passed in, in which case the image resolution will be used.
+These values will override the resolution stored in the input image, if present,  unless the special values `<0,0>` are passed in, in which case the image resolution will be used. 
 
-####    `-Q <display resolution X,display resolution Y>`
+If display resolution is *not* set, as described below, then display resolution will be set equal to capture resolution.
 
-Capture resolution in pixels/metre, in double precision.
+####    `-D <display resolution X,display resolution Y>`
+
+Display resolution in pixels/metre, in double precision.
 
 ####   `-h` 
 
