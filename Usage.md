@@ -1,4 +1,4 @@
-Note: angular brackets indicate flag value, and should not be used in the actual command line.
+Note: angular brackets indicate a flag value, and should not be used in the actual command line.
 
 ## Compression
 
