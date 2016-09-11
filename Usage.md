@@ -1,3 +1,5 @@
+Note: angular brackets indicate flag value, and should not be used in the actual command line.
+
 ## Compression
 
 **Warning: RESET and BYPASS encode modes are broken at the moment. Please do not use these encode modes.**
