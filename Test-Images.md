@@ -1,0 +1,1 @@
+http://imagecompression.info/test_images/
