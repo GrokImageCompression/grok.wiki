@@ -2,7 +2,7 @@ Note: angular brackets indicate a flag value, and should not be used in the actu
 
 ## Compression
 
-**Warning: RESET and BYPASS encode modes are broken at the moment. Please do not use these encode modes.**
+**Warning: RESET and BYPASS encode modes are broken at the moment for lossless encoding. Please do not use these encode modes for lossless encoding!!.**
 
 ### `opj_compress` ....
 
