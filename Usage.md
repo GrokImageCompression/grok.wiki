@@ -29,7 +29,7 @@ Output file. Required when using `-i` option. Valid output image extensions are 
 
 ####  `[-y|-ImgDir] <directory_path>`
 
-Path to the folder where the images to be compressed are stored. Either this argument or the -i argument described above is required. When Image files are in the same directory as the executable it can be indicated by a dot "." argument. When using this option, output format must be specified using -OutFor. The output codestreams are saved in the same folder.
+Path to the folder where the images to be compressed are stored. Either this argument or the -i argument described above is required. When Image files are in the same directory as the executable it can be indicated by a dot "." argument. When using this option, output format must be specified using -OutFor. The output code streams are saved in the same folder.
 
 ####   `[-a|-OutDir]` <output directory>
 
@@ -192,12 +192,12 @@ Add <comment> in the comment marker segment.
 
 ####   `[-g|-PluginPath]` <plugin path>
 
-*(Grok pro)* Path to Grok pro plugin, which will handle T1 compression. 
+**(Grok pro)** Path to Grok pro plugin, which will handle T1 compression. 
 Default search path for plugin is in same folder as `opj_compress` binary
 
 ####   `[-G|-DeviceId]` <device ID>
 
-*(Grok pro)* For Grok pro plugin used with multi-GPU system, specify which single GPU accelerator to run codec on.
+**(Grok pro)** For Grok pro plugin used with multi-GPU system, specify which single GPU accelerator to run codec on.
 If this command line flag is not used, or a value of -1 is passed in, default behaviour is to use all accelerators,
 in round robin scheduling.
 
