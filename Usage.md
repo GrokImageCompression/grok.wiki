@@ -173,6 +173,10 @@ If display resolution is *not* set, as described below, then display resolution 
 
 Display resolution in pixels/metre, in double precision.
 
+####    `[-C|-Comment] <comment>`
+
+Add <comment> in the comment marker segment.
+
 #### When only the input and output files are specified, the following default option values are used:
 
     Lossless compression
