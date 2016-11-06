@@ -15,19 +15,19 @@ This program reads in an image of a certain type and converts it to a JPEG 2000 
 
 Input file. Either this argument or the `-ImgDir` argument described below is required. Valid input image extensions are BMP, PGM, PGX, PNG, PNM, PPM, RAW, RAWL, TGA, TIF. For PNG resp. TIF, one needs libpng resp. libtiff. Concerning the BMP format, the coder accepts 24 bits color images and 8 bits (RLE or no-RLE) images. TIF files can have up to 16 bits per component. With RAW or RAWL images, the `-F` parameter must be used (see below). In the case of raw images with a component depth value between 9 and 16 bits, each component's data must be stored on two bytes (RAW format assumes big endianness, RAWL assumes little endianness) When using this option, the output file must be specified using -`o`.
 
-####  `[-o| <file>`
+####  `[-o|-OutputFile] <file>`
 
 Output file. Required when using `-i` option. Valid output image extensions are J2K, JP2, J2C.
 
-####  `-ImgDir <directory_path>`
+####  `[-y|-ImgDir] <directory_path>`
 
 Path to the folder where the images to be compressed are stored. Either this argument or the -i argument described above is required. When Image files are in the same directory as the executable it can be indicated by a dot "." argument. When using this option, output format must be specified using -OutFor. The output codestreams are saved in the same folder.
 
-####  `-OutFor <J2K|J2C|JP2>`
+####  `[-O|-OutFor] <J2K|J2C|JP2>`
 
 Output format used to compress the images read from the directory specified with -ImgDir. Required when -ImgDir option is used. Accepted formats are J2K, J2C, and JP2.
 
-####  `-F <width>,<height>,<ncomp>,<bitdepth>,{s,u}@<dx1>x<dy1>:...:<dxn>x<dyn>`
+####  `[-F|-RawFormat] <width>,<height>,<ncomp>,<bitdepth>,{s,u}@<dx1>x<dy1>:...:<dxn>x<dyn>`
 
 Raw input image characteristics. If subsampling is omitted, 1x1 is assumed for all components. Required only if RAW or RAWL input file is provided.
 
@@ -35,39 +35,39 @@ Example of a raw 512x512 image with 4:2:0 subsampling
 
        -F 512,512,3,8,u@1x1:2x2:2x2
 
-####  `-r <compression ratio>,<compression ratio>,...`
+####  `[-r|-CompressionRatios] <compression ratio>,<compression ratio>,...`
 
 Compression ratio values. Each value is a factor of compression, thus 20 means 20 times compressed. Each value represents a quality layer. The order used to define the different levels of compression is important and must be from left to right in descending order. A final lossless quality layer will be signified by the value 1. Default: 1 single lossless quality layer.
 
-####  `-q <quality in dB>,<quality in dB>,...`
+####  `[-q|-Quality] <quality in dB>,<quality in dB>,...`
 
 Quality values. Each value is a psnr, to be given in dB, and represents a quality layer. The order used to define the different psnr-values is important and must be from left to right in ascending order. Default: 1 single lossless quality layer.
 
-####  `-n <number of resolutions>`
+####  `[-n|-Resolutions] <number of resolutions>`
 
 Number of resolutions. It corresponds to the number of DWT decompositions +1. Default: 6.
 
-####  `-b <cblk width>,<cblk height>`
+####  `[-b|-CodeBlockDim] <cblk width>,<cblk height>`
 
 Code-block size. The dimension must respect the constraint defined in the JPEG-2000 standard (no dimension smaller than 4 or greater than 1024, no code-block with more than 4096 coefficients). The maximum value authorized is 64x64. Default: 64x64.
 
-####  `-c [<prec width>,<prec height>],[<prec width>,<prec height>],...`
+####  `[-c|PrecinctDim] [<prec width>,<prec height>],[<prec width>,<prec height>],...`
 
 Precinct size. Values specified must be power of 2. Multiple records may be supplied, in which case the first record refers to the highest resolution level and subsequent records to lower resolution levels. The last specified record is right-shifted for each remaining lower resolution levels. Default: `2^15x2^15` at each resolution.
 
-####  `-t <tile width>,<tile height>`
+####  `[-t|-TileDim] <tile width>,<tile height>`
 
 Tile size. Default: the dimension of the whole image, thus only one tile.
 
-####  -I
+####  [-I|-Irreversible]
 
 Irreversible compression (ICT + DWT 9-7). This option offers the possibility to work with the Irreversible Color Transformation (ICT) in place of the Reversible Color Transformation (RCT) and with the irreversible DWT 9-7 in place of the 5-3 filter. Default: off.
 
-####  -p <progression order>
+####  [-p|-ProgressionOrder] <progression order>
 
 Progression order. The five progression orders are : LRCP, RLCP, RPCL, PCRL and CPRL. Default: LRCP.
 
-####  `-cinema2K <24|48>`
+####  `[-w|-cinema2K] <24|48>`
 
 Cinema2K profile.This option generates a codestream compliant to the Digital cinema specifications for a 2K resolution content. The value given is the frame rate which can be 24 or 48 fps. The main specifications of the JPEG Profile-3 (2K Digital Cinema Profile) are:
 
@@ -81,7 +81,7 @@ Cinema2K profile.This option generates a codestream compliant to the Digital cin
 * Tile parts = 3; Each tile part contains data necessary to decompress one 2K color component
 * 12 bits per component.
 
-####  -cinema4K
+####  [-x|-cinema4K]
 
 Cinema4K profile. This option generates a codestream compliant to the Digital cinema specifications for a 4K resolution content. The value for frame rate should not be specified. Value is initialized to 24fps. The main specifications of the JPEG Profile-4 (4K Digital Cinema Profile) are
 
@@ -95,7 +95,7 @@ Cinema4K profile. This option generates a codestream compliant to the Digital ci
 * Tile parts = 6; Each of first 3 tile parts contains data necessary to decompress one 2K color component, and each of last 3 tile parts contains data necessary to decompress one 4K color component.
 * 12 bits per component
 
-####  `-POC T<tile number>=<res num start>,<comp num start>,<layer num end>,<res num end>,<comp num end>,<progression order>` 
+####  `[-P|-POC] T<tile number>=<res num start>,<comp num start>,<layer num end>,<res num end>,<comp num end>,<progression order>` 
 
 Progression order change. This defines the bounds of resolution, color component, layer and progression order if a progression order change is desired.
 
