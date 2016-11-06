@@ -15,6 +15,9 @@ This program reads in an image of a certain type and converts it to a JPEG 2000 
 
 Print a help message and exit.
 
+####   `[-H|-NumThreads]` <number of threads>
+
+Number of threads used for T1 compression. Default is 8.
 
 ####  `[-i|-InputFile] <file>`
 
@@ -27,6 +30,10 @@ Output file. Required when using `-i` option. Valid output image extensions are 
 ####  `[-y|-ImgDir] <directory_path>`
 
 Path to the folder where the images to be compressed are stored. Either this argument or the -i argument described above is required. When Image files are in the same directory as the executable it can be indicated by a dot "." argument. When using this option, output format must be specified using -OutFor. The output codestreams are saved in the same folder.
+
+####   `[-a|-OutDir]` <output directory>
+
+Output directory where compressed files are stored. Only relevant when [-y|-ImgDir] flag is set.
 
 ####  `[-O|-OutFor] <J2K|J2C|JP2>`
 
@@ -180,6 +187,18 @@ Display resolution in pixels/metre, in double precision.
 ####    `[-C|-Comment] <comment>`
 
 Add <comment> in the comment marker segment.
+
+####   `[-g|-PluginPath]` <plugin path>
+
+Path to custom plugin that will handle T1 compression. 
+Default search path for plugin is in same folder as opj_compress binary
+
+####   `[-G|-DeviceId]` <device ID>
+
+(GPU) For multi-GPU configurations, specify which single GPU accelerator to run codec on.
+If this command line flag is not used, or a value of -1 is passed in, default behaviour is to use all accelerators,
+in round robin scheduling.
+
 
 #### When only the input and output files are specified, the following default option values are used:
 
