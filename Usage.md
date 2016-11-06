@@ -1,3 +1,5 @@
+Note: square brackets contain short and long command line options, separated by a pipe.  Choose only one of the two options, and please do not use the square brackets in the actual command line.
+
 Note: angular brackets indicate a flag value, and should not be used in the actual command line.
 
 ## Compression
@@ -8,11 +10,11 @@ Note: angular brackets indicate a flag value, and should not be used in the actu
 
 This program reads in an image of a certain type and converts it to a JPEG 2000 file. `opj_compress` command line options are listed below:
 
-####  `-i <file>`
+####  `[-i|-InputFile] <file>`
 
 Input file. Either this argument or the `-ImgDir` argument described below is required. Valid input image extensions are BMP, PGM, PGX, PNG, PNM, PPM, RAW, RAWL, TGA, TIF. For PNG resp. TIF, one needs libpng resp. libtiff. Concerning the BMP format, the coder accepts 24 bits color images and 8 bits (RLE or no-RLE) images. TIF files can have up to 16 bits per component. With RAW or RAWL images, the `-F` parameter must be used (see below). In the case of raw images with a component depth value between 9 and 16 bits, each component's data must be stored on two bytes (RAW format assumes big endianness, RAWL assumes little endianness) When using this option, the output file must be specified using -`o`.
 
-####  `-o <file>`
+####  `[-o| <file>`
 
 Output file. Required when using `-i` option. Valid output image extensions are J2K, JP2, J2C.
 
