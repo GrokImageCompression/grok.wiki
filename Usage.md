@@ -11,6 +11,11 @@
 
 This program reads in an image of a certain type and converts it to a JPEG 2000 file. `opj_compress` command line options are listed below:
 
+####   `[-h|-help]` 
+
+Print a help message and exit.
+
+
 ####  `[-i|-InputFile] <file>`
 
 Input file. Either this argument or the `-ImgDir` argument described below is required. Valid input image extensions are BMP, PGM, PGX, PNG, PNM, PPM, RAW, RAWL, TGA, TIF. For PNG resp. TIF, one needs libpng resp. libtiff. Concerning the BMP format, the coder accepts 24 bits color images and 8 bits (RLE or no-RLE) images. TIF files can have up to 16 bits per component. With RAW or RAWL images, the `-F` parameter must be used (see below). In the case of raw images with a component depth value between 9 and 16 bits, each component's data must be stored on two bytes (RAW format assumes big endianness, RAWL assumes little endianness) When using this option, the output file must be specified using -`o`.
@@ -59,11 +64,11 @@ Precinct size. Values specified must be power of 2. Multiple records may be supp
 
 Tile size. Default: the dimension of the whole image, thus only one tile.
 
-####  [-I|-Irreversible]
+####  `[-I|-Irreversible]`
 
 Irreversible compression (ICT + DWT 9-7). This option offers the possibility to work with the Irreversible Color Transformation (ICT) in place of the Reversible Color Transformation (RCT) and with the irreversible DWT 9-7 in place of the 5-3 filter. Default: off.
 
-####  [-p|-ProgressionOrder] <progression order>
+####  `[-p|-ProgressionOrder]` <progression order>
 
 Progression order. The five progression orders are : LRCP, RLCP, RPCL, PCRL and CPRL. Default: LRCP.
 
@@ -81,7 +86,7 @@ Cinema2K profile.This option generates a codestream compliant to the Digital cin
 * Tile parts = 3; Each tile part contains data necessary to decompress one 2K color component
 * 12 bits per component.
 
-####  [-x|-cinema4K]
+####  `[-x|-cinema4K]`
 
 Cinema4K profile. This option generates a codestream compliant to the Digital cinema specifications for a 4K resolution content. The value for frame rate should not be specified. Value is initialized to 24fps. The main specifications of the JPEG Profile-4 (4K Digital Cinema Profile) are
 
@@ -103,19 +108,19 @@ Example:
 
     -POC T1=0,0,1,5,3,CPRL/T1=5,0,1,6,3,CPRL
 
-####  `-s <subX,subY>`
+####  `[-s|-SubsamplingFactor] <subX,subY>`
 
 Subsampling factor in X and Y direction, for all components. Currently, this option only enlarges the image canvas and does not not actually reduce the image size. Value higher than 2 can be a source of error ! Default: no subsampling.
 
-####  `-SOP`
+####  `[-S|-SOP]`
 
 SOP marker before each packet. This option offers the possibility to add a specific marker before each packet. Default: no SOP.
 
-####  `-EPH`
+####  `[-E|-EPH]`
 
 EPH marker after each packet header. This option offers the possibility to add a specific marker at the head of each packet header. Default: no EPH.
 
-####  `-M <key value>`
+####  `[-M|-Mode] <key value>`
 
 Switch modes. This option offers the possibility to use a mode switch during the encoding process. There are 6 modes switches:
 * BYPASS(LAZY) [1]
@@ -131,21 +136,21 @@ Default: no mode switch.
     Example : RESTART(4) + RESET(2) + SEGMARK(32) => -M 38
 
 
-####  `-ROI c=<component index>,U=<upshifting value>`
+####  `[-R|-ROI] c=<component index>,U=<upshifting value>`
 
 Quantization indices upshifted for a component. 
 
 Warning: This option does not implement the usual ROI (Region of Interest). It should be understood as a "Component of Interest". It offers the possibility to upshift the value of a component during quantization step. The value after c= is the component number [0, 1, 2, ...] and the value after U= is the value of upshifting. U must be in the range [0, 37].
 
-####   `-d <off_X,off_Y>`
+####   `[-d|-ImageOffset] <off_X,off_Y>`
 
 Offset of the image origin. The division in tile could be modified as the anchor point for tiling will be different than the image origin. However we must keep in mind that the offset of the image can not be higher than the tile dimension if the tile option is used. The 2 values are respectively for X and Y axis offset. Default: no offset.
 
-####   `-T <off_X,off_Y>`
+####   `[-T|-TileOffset] <off_X,off_Y>`
 
 Offset of the tile origin. We must keep in mind that the tile anchor point can not be on the image area. The 2 values are respectively for X and Y axis offset. Default: no offset.
 
-####   `-mct {0,1,2}`
+####   `[-Y|-mct] {0,1,2}`
 
 Explicitly specify if a Multiple Component Transform has to be used. 
 0: no MCT 
@@ -153,25 +158,20 @@ Explicitly specify if a Multiple Component Transform has to be used.
 2: custom MCT. 
 If custom MCT, "-m" option has to be used (see below). By default, RGB->YCC conversion is used if there are 3 components or more, no conversion otherwise.
 
-####   `-m <file>`
+####   `[-m|-CustomMCT] <file>`
 
-Use array-based MCT, values are coma separated, line by line no specific separators between lines, no space allowed between values. If this option is used, it automatically sets "-mct" option to 2.
+Use custom array-based MCT of 32 bit signed values, comma separated, line-by-line no specific separators between lines, no space allowed between values. If this option is used, it automatically sets "-mct" option to 2.
 
-####    `-Q <capture resolution X,capture resolution Y>`
+####    `[-Q|-CaptureRes] <capture resolution X,capture resolution Y>`
 
-Capture resolution in pixels/metre, in double precision.
-These values will override the resolution stored in the input image, if present,  unless the special values `<0,0>` are passed in, in which case the image resolution will be used. 
+Capture resolution in pixels/meter, in double precision.
+These values will override the resolution stored in the input image, if present, unless the special values `<0,0>` are passed in, in which case the image resolution will be used. 
 
 If display resolution is *not* set, as described below, then display resolution will be set equal to capture resolution.
 
-####    `-D <display resolution X,display resolution Y>`
+####    `[-D|-DisplayRes] <display resolution X,display resolution Y>`
 
 Display resolution in pixels/metre, in double precision.
-
-####   `-h` 
-
-Print a help message and exit.
-
 
 #### When only the input and output files are specified, the following default option values are used:
 
