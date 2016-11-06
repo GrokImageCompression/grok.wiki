@@ -169,11 +169,11 @@ Explicitly specify if a Multiple Component Transform has to be used.
 * 1: RGB->YCC conversion 
 * 2: custom MCT. 
 
-If custom MCT, "-m" option has to be used (see below). By default, RGB->YCC conversion is used if there are 3 components or more, no conversion otherwise.
+If custom MCT, '-m' option has to be used (see below). By default, RGB->YCC conversion is used if there are 3 components or more, no conversion otherwise.
 
 ####   `[-m|-CustomMCT] <file>`
 
-Use custom array-based MCT of 32 bit signed values, comma separated, line-by-line no specific separators between lines, no space allowed between values. If this option is used, it automatically sets "-mct" option to 2.
+Use custom array-based MCT of 32 bit signed values, comma separated, line-by-line no specific separators between lines, no space allowed between values. If this option is used, it automatically sets `-mct` option to 2.
 
 ####    `[-Q|-CaptureRes] <capture resolution X,capture resolution Y>`
 
