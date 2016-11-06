@@ -135,6 +135,10 @@ Default: no mode switch.
 
     Example : RESTART(4) + RESET(2) + SEGMARK(32) => -M 38
 
+####  `[-u|-TP] <R|L|C>`
+
+Divide packets of every tile into tile-parts.
+Division is made by grouping Resolutions (R), Layers (L) or Components (C).
 
 ####  `[-R|-ROI] c=<component index>,U=<upshifting value>`
 
