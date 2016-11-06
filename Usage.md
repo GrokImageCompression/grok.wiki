@@ -182,7 +182,7 @@ If display resolution is *not* set, as described below, then display resolution 
 
 ####    `[-D|-DisplayRes] <display resolution X,display resolution Y>`
 
-Display resolution in pixels/metre, in double precision.
+Display resolution in pixels/meter, in double precision.
 
 ####    `[-C|-Comment] <comment>`
 
