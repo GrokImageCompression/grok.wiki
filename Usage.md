@@ -107,7 +107,7 @@ Cinema4K profile. This option generates a code stream compliant with the DCI spe
 * Tile parts = 6; Each of first 3 tile parts contains data necessary to decompress one 2K color component, and each of last 3 tile parts contains data necessary to decompress one 4K color component.
 * 12 bits per component
 
-####  `[-P|-POC] T<tile number>=<res num start>,<comp num start>,<layer num end>,<res num end>,<comp num end>,<progression order>` 
+####  `[-P|-POC] T<tile number 1>=<res num start>,<comp num start>,<layer num end>,<res num end>,<comp num end>,<progression order>/T<tile number 2>=...` 
 
 Progression order change. This defines the bounds of resolution, color component, layer and progression order if a progression order change is desired.
 
