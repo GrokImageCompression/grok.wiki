@@ -191,7 +191,7 @@ Add <comment> in the comment marker segment.
 ####   `[-g|-PluginPath]` <plugin path>
 
 Path to custom plugin that will handle T1 compression. 
-Default search path for plugin is in same folder as opj_compress binary
+Default search path for plugin is in same folder as `opj_compress` binary
 
 ####   `[-G|-DeviceId]` <device ID>
 
