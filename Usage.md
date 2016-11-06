@@ -175,14 +175,14 @@ Use custom array-based MCT of 32 bit signed values, comma separated, line-by-lin
 
 ####    `[-Q|-CaptureRes] <capture resolution X,capture resolution Y>`
 
-Capture resolution in pixels/meter, in double precision.
+Capture resolution in pixels/metre, in double precision.
 These values will override the resolution stored in the input image, if present, unless the special values `<0,0>` are passed in, in which case the image resolution will be used. 
 
 If display resolution is *not* set, as described below, then display resolution will be set equal to capture resolution.
 
 ####    `[-D|-DisplayRes] <display resolution X,display resolution Y>`
 
-Display resolution in pixels/meter, in double precision.
+Display resolution in pixels/metre, in double precision.
 
 ####    `[-C|-Comment] <comment>`
 
