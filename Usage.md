@@ -197,7 +197,7 @@ Default search path for plugin is in same folder as `opj_compress` binary
 
 ####   `[-G|-DeviceId]` <device ID>
 
-**(Grok pro)** For Grok pro plugin used with multi-GPU system, specify which single GPU accelerator to run codec on.
+**(Grok pro)** For Grok pro plugin with multi-GPU system, specify which single GPU accelerator to run codec on.
 If this command line flag is not used, or a value of -1 is passed in, default behaviour is to use all accelerators,
 in round robin scheduling.
 
