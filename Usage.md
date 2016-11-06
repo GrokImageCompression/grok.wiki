@@ -164,9 +164,11 @@ Offset of the tile origin. We must keep in mind that the tile anchor point can n
 ####   `[-Y|-mct] {0,1,2}`
 
 Explicitly specify if a Multiple Component Transform has to be used. 
-0: no MCT 
-1: RGB->YCC conversion 
-2: custom MCT. 
+
+* 0: no MCT 
+* 1: RGB->YCC conversion 
+* 2: custom MCT. 
+
 If custom MCT, "-m" option has to be used (see below). By default, RGB->YCC conversion is used if there are 3 components or more, no conversion otherwise.
 
 ####   `[-m|-CustomMCT] <file>`
