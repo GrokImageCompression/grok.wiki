@@ -53,11 +53,11 @@ Compression ratio values. Each value is a factor of compression, thus 20 means 2
 
 ####  `[-q|-Quality] <quality in dB>,<quality in dB>,...`
 
-Quality values. Each value is a psnr, to be given in dB, and represents a quality layer. The order used to define the different psnr-values is important and must be from left to right in ascending order. Default: 1 single lossless quality layer.
+Quality values. Each value is a PSNR measure, given in dB, representing a quality layer. The order used to define the different PSNR values is important and must be from left to right in ascending order. Default: 1 single lossless quality layer.
 
 ####  `[-n|-Resolutions] <number of resolutions>`
 
-Number of resolutions. It corresponds to the number of DWT decompositions +1. Default: 6.
+Number of resolutions. It corresponds to the `number of DWT decompositions +1`. Default: 6.
 
 ####  `[-b|-CodeBlockDim] <cblk width>,<cblk height>`
 
