@@ -47,6 +47,13 @@ Example of a raw 512x512 image with 4:2:0 subsampling
 
        -F 512,512,3,8,u@1x1:2x2:2x2
 
+####  `[-A|-RateControlAlgorithm] <0|1>`
+
+Select algorithm used for rate control.
+* 0: Bisection search for optimal threshold using all code passes in code blocks. (default) (slightly higher PSRN than algorithm 1)
+* 1: Bisection search for optimal threshold using only feasible truncation points, on convex hull.
+
+
 ####  `[-r|-CompressionRatios] <compression ratio>,<compression ratio>,...`
 
 Compression ratio values. Each value is a factor of compression, thus 20 means 20 times compressed. Each value represents a quality layer. The order used to define the different levels of compression is important and must be from left to right in descending order. A final lossless quality layer will be signified by the value 1. Default: 1 single lossless quality layer.
