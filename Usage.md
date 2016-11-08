@@ -39,7 +39,7 @@ Output directory where compressed files are stored. Only relevant when [-y|-ImgD
 
 Output format used to compress the images read from the directory specified with -ImgDir. Required when -ImgDir option is used. Accepted formats are J2K, J2C, and JP2.
 
-####  `[-F|-RawFormat] <width>,<height>,<ncomp>,<bitdepth>,{s,u}@<dx1>x<dy1>:...:<dxn>x<dyn>`
+####  `[-F|-Raw] <width>,<height>,<ncomp>,<bitdepth>,{s,u}@<dx1>x<dy1>:...:<dxn>x<dyn>`
 
 Raw input image characteristics. If subsampling is omitted, 1x1 is assumed for all components. Required only if RAW or RAWL input file is provided.
 
@@ -70,7 +70,7 @@ Number of resolutions. It corresponds to the `number of DWT decompositions +1`. 
 
 Code-block size. The dimension must respect the constraint defined in the JPEG-2000 standard (no dimension smaller than 4 or greater than 1024, no code-block with more than 4096 coefficients). The maximum value authorized is 64x64. Default: 64x64.
 
-####  `[-c|PrecinctDim] [<prec width>,<prec height>],[<prec width>,<prec height>],...`
+####  `[-c|PrecinctDims] [<prec width>,<prec height>],[<prec width>,<prec height>],...`
 
 Precinct size. Values specified must be power of 2. Multiple records may be supplied, in which case the first record refers to the highest resolution level and subsequent records to lower resolution levels. The last specified record is right-shifted for each remaining lower resolution levels. Default: `2^15x2^15` at each resolution.
 
@@ -122,7 +122,7 @@ Example:
 
     -POC T1=0,0,1,5,3,CPRL/T1=5,0,1,6,3,CPRL
 
-####  `[-s|-SubsamplingFactor] <subX,subY>`
+####  `[-s|-Subsampling] <subX,subY>`
 
 Subsampling factor in X and Y direction, for all components. Currently, this option only enlarges the image canvas and does not not actually reduce the image size. Value higher than 2 can be a source of error ! Default: no subsampling.
 
