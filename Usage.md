@@ -21,23 +21,23 @@ Number of threads used for T1 compression. Default is 8.
 
 ####  `[-i|-InputFile] <file>`
 
-Input file. Either this argument or the `-ImgDir` argument described below is required. Valid input image extensions are BMP, PGM, PGX, PNG, PNM, PPM, RAW, RAWL, TGA, TIF. For PNG resp. TIF, one needs libpng resp. libtiff. Concerning the BMP format, the coder accepts 24 bits color images and 8 bits (RLE or no-RLE) images. TIF files can have up to 16 bits per component. With RAW or RAWL images, the `-F` parameter must be used (see below). In the case of raw images with a component depth value between 9 and 16 bits, each component's data must be stored on two bytes (RAW format assumes big endianness, RAWL assumes little endianness) When using this option, the output file must be specified using -`o`.
+Input file. Either this argument or the `[-y|-ImgDir]` argument described below is required. Valid input image extensions are BMP, PGM, PGX, PNG, PNM, PPM, RAW, RAWL, TGA, TIF. For PNG resp. TIF, one needs libpng resp. libtiff. Concerning the BMP format, the coder accepts 24 bits color images and 8 bits (RLE or no-RLE) images. TIF files can have up to 16 bits per component. With RAW or RAWL (RAW Little endian) images, the `[-F|-Raw]` parameter must be used (see below). In the case of raw images with a component depth value between 9 and 16 bits, each component's data must be stored on two bytes (RAW format assumes big endianness, RAWL assumes little endianness) When using this option, the output file must be specified using -`o`.
 
 ####  `[-o|-OutputFile] <file>`
 
-Output file. Required when using `-i` option. Valid output image extensions are J2K, JP2, J2C.
+Output file. Required when using `[-i|-InputFile]` option. Valid output image extensions are J2K, JP2, J2C.
 
 ####  `[-y|-ImgDir] <directory_path>`
 
-Path to the folder where the images to be compressed are stored. Either this argument or the -i argument described above is required. When Image files are in the same directory as the executable it can be indicated by a dot "." argument. When using this option, output format must be specified using -OutFor. The output code streams are saved in the same folder.
+Path to the folder where the images to be compressed are stored. Either this argument or the -i argument described above is required. When Image files are in the same directory as the executable it can be indicated by a dot "." argument. When using this option, output format must be specified using `[-O|-OutFor]`. 
 
 ####   `[-a|-OutDir]` <output directory>
 
-Output directory where compressed files are stored. Only relevant when [-y|-ImgDir] flag is set.
+Output directory where compressed files are stored. Only relevant when [-y|-ImgDir] flag is set. Default: same directory as specified by `[-y|-ImgDir].
 
 ####  `[-O|-OutFor] <J2K|J2C|JP2>`
 
-Output format used to compress the images read from the directory specified with -ImgDir. Required when -ImgDir option is used. Accepted formats are J2K, J2C, and JP2.
+Output format used to compress the images read from the directory specified with `[-y|-ImgDir]`. Required when `[-y|-ImgDir]` option is used. Accepted formats are J2K, J2C, and JP2.
 
 ####  `[-F|-Raw] <width>,<height>,<ncomp>,<bitdepth>,{s,u}@<dx1>x<dy1>:...:<dxn>x<dyn>`
 
@@ -50,8 +50,8 @@ Example of a raw 512x512 image with 4:2:0 subsampling
 ####  `[-A|-RateControlAlgorithm] <0|1>`
 
 Select algorithm used for rate control.
-* 0: Bisection search for optimal threshold using all code passes in code blocks. (default) (slightly higher PSRN than algorithm 1)
-* 1: Bisection search for optimal threshold using only feasible truncation points, on convex hull.
+* 0: Bisection search for optimal threshold using all code passes in code blocks. (default; slightly higher PSRN than algorithm 1)
+* 1: Bisection search for optimal threshold using only feasible truncation points, on convex hull. Faster than algorithm 0.
 
 
 ####  `[-r|-CompressionRatios] <compression ratio>,<compression ratio>,...`
@@ -236,9 +236,9 @@ This program reads in a jpeg2000 image and converts it to another image type.
 Valid input image extensions are .j2k, .jp2, .j2c, .jpt
 Valid output image extensions are .bmp, .pgm, .pgx, .png, .pnm, .ppm, .raw, .tga, .tif . For PNG resp. TIF it needs libpng resp. libtiff .
 
-#### `-i <file>`
+#### `[-i|-InputFile] <file>`
 
-Input file. Either this argument or the -ImgDir argument described below is required. Valid input image extensions are J2K, JP2, JPC, JPT. When using this option output file must be specified using -o.
+Input file. Either this argument or the `[a|-ImgDir]` argument described below is required. Valid input image extensions are J2K, JP2, JPC, JPT. When using this option output file must be specified using -o.
 
 ####   `-o <file>`
 
