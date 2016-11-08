@@ -33,7 +33,7 @@ Path to the folder where the images to be compressed are stored. Either this arg
 
 ####   `[-a|-OutDir]` <output directory>
 
-Output directory where compressed files are stored. Only relevant when [-y|-ImgDir] flag is set. Default: same directory as specified by `[-y|-ImgDir].
+Output directory where compressed files are stored. Only relevant when the `[-y|-ImgDir]` flag is set. Default: same directory as specified by `[-y|-ImgDir].
 
 ####  `[-O|-OutFor] <J2K|J2C|JP2>`
 
@@ -80,7 +80,7 @@ Tile size. Default: the dimension of the whole image, thus only one tile.
 
 ####  `[-I|-Irreversible]`
 
-Irreversible compression (ICT + DWT 9-7). This option offers the possibility to work with the Irreversible Color Transformation (ICT) in place of the Reversible Color Transformation (RCT) and with the irreversible DWT 9-7 in place of the 5-3 filter. Default: off.
+Irreversible compression (ICT + DWT 9-7). This option enables the Irreversible Color Transformation (ICT) in place of the Reversible Color Transformation (RCT) and the irreversible DWT 9-7 in place of the 5-3 filter. Default: off.
 
 ####  `[-p|-ProgressionOrder]` <progression order>
 
@@ -88,7 +88,7 @@ Progression order. The five progression orders are : LRCP, RLCP, RPCL, PCRL and 
 
 ####  `[-w|-cinema2K] <24|48>`
 
-Cinema2K profile.This option generates a codestream compliant with the DCI specifications for 2K resolution content. The value given is the frame rate, which can be either 24 or 48 fps. The main specifications of the JPEG 2000 Profile-3 (2K Digital Cinema Profile) are:
+Cinema2K profile.This option generates a codes tream compliant with the DCI specifications for 2K resolution content. The value given is the frame rate, which can be either 24 or 48 fps. The main specifications of the JPEG 2000 Profile-3 (2K Digital Cinema Profile) are:
 
 * Image size = 2048 x 1080 (at least one of the dimensions should match 2048 x 1080)
 * Single tile * Wavelet transform levels = Maximum of 5
@@ -102,7 +102,7 @@ Cinema2K profile.This option generates a codestream compliant with the DCI speci
 
 ####  `[-x|-cinema4K]`
 
-Cinema4K profile. This option generates a code stream compliant with the DCI specifications for 4K resolution content. A value for frame rate should not be specified. This value is set to 24fps. The main specifications of the JPEG 2000 Profile-4 (4K Digital Cinema Profile) are
+Cinema4K profile. This option generates a code stream compliant with the DCI specifications for 4K resolution content. A value for frame rate should not be specified - it is set to 24fps. The main specifications of the JPEG 2000 Profile-4 (4K Digital Cinema Profile) are
 
 * Image size = 4096 x 2160 (at least one of the dimensions must match 4096 x 2160)
 * Single tile * Wavelet transform levels = Maximum of 6 and minimum of 1
@@ -128,11 +128,11 @@ Subsampling factor in X and Y direction, for all components. Currently, this opt
 
 ####  `[-S|-SOP]`
 
-SOP marker before each packet. This option offers the possibility to add a specific marker before each packet. Default: no SOP.
+SOP marker is added before each packet. Default: no SOP.
 
 ####  `[-E|-EPH]`
 
-EPH marker after each packet header. This option offers the possibility to add a specific marker at the head of each packet header. Default: no EPH.
+EPH marker is added after each packet header. Default: no EPH.
 
 ####  `[-M|-Mode] <key value>`
 
@@ -144,7 +144,7 @@ Switch modes. This option offers the possibility to use a mode switch during the
 * ERTERM(SEGTERM) [16] 
 * SEGMARK(SEGSYM) [32] 
 
-If more than one mode switch is used, the value between [] must be added. 
+If more than one mode switch is used, the value between `[]` must be added. 
 Default: no mode switch.
 
     Example : RESTART(4) + RESET(2) + SEGMARK(32) => -M 38
@@ -162,25 +162,25 @@ Warning: This option does not implement the usual ROI (Region of Interest). It s
 
 ####   `[-d|-ImageOffset] <off_X,off_Y>`
 
-Offset of the image origin. The division in tile could be modified as the anchor point for tiling will be different than the image origin. However we must keep in mind that the offset of the image can not be higher than the tile dimension if the tile option is used. The 2 values are respectively for X and Y axis offset. Default: no offset.
+Offset of the image origin. The division in tile could be modified as the anchor point for tiling will be different than the image origin. Keep in mind that the offset of the image can not be higher than the tile dimension if the tile option is used. The two values are respectively for X and Y axis offset. Default: no offset.
 
 ####   `[-T|-TileOffset] <off_X,off_Y>`
 
-Offset of the tile origin. We must keep in mind that the tile anchor point can not be on the image area. The 2 values are respectively for X and Y axis offset. Default: no offset.
+Offset of the tile origin. Keep in mind that the tile anchor point can not be on the image area. The two values are respectively for X and Y axis offset. Default: no offset.
 
 ####   `[-Y|-mct] {0,1,2}`
 
-Explicitly specify if a Multiple Component Transform has to be used. 
+Specify explicitly if a Multiple Component Transform has to be used. 
 
 * 0: no MCT 
 * 1: RGB->YCC conversion 
 * 2: custom MCT. 
 
-For custom MCT, `-m` option has to be used (see below). By default, RGB->YCC conversion is used if there are 3 components or more, no conversion otherwise.
+For custom MCT, `[-m|-CustomMCT]` option has to be used (see below). By default, RGB->YCC conversion is used if there are 3 components or more, no conversion otherwise.
 
 ####   `[-m|-CustomMCT] <file>`
 
-Use custom array-based MCT of 32 bit signed values, comma separated, line-by-line no specific separators between lines, no space allowed between values. If this option is used, it automatically sets `-mct` option to 2.
+Use custom array-based MCT of 32 bit signed values, comma separated, line-by-line no specific separators between lines, no space allowed between values. If this option is used, it automatically sets `[-Y|-mct]` option equal to 2.
 
 ####    `[-Q|-CaptureRes] <capture resolution X,capture resolution Y>`
 
@@ -199,12 +199,12 @@ Add <comment> in the comment marker segment.
 
 ####   `[-g|-PluginPath]` <plugin path>
 
-**(Grok pro)** Path to Grok pro plugin, which will handle T1 compression. 
+**(Grok pro)** Path to Grok pro plugin, which handles T1 compression. 
 Default search path for plugin is in same folder as `opj_compress` binary
 
 ####   `[-G|-DeviceId]` <device ID>
 
-**(Grok pro)** For Grok pro plugin with multi-GPU system, specify which single GPU accelerator to run codec on.
+**(Grok pro)** For Grok pro plugin with multi-GPU system. Specifies which single GPU accelerator to run codec on.
 If this command line flag is not used, or a value of -1 is passed in, default behaviour is to use all accelerators,
 in round robin scheduling.
 
