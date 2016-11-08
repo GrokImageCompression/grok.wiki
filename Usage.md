@@ -266,6 +266,13 @@ Layer number. Set the maximum number of quality layers to decode. If there are f
 
 Decoding area. Set the decoded area. By default the entire image is decoded.
 
+####  `[-c|-Compression]` 
+
+Compress output image data. Currently, this flag is only applicable when output format is set
+to `TIF`, and the only supported value is 8, corresponding to COMPRESSION_ADOBE_DEFLATE compression
+for TIFF. Default: 0 - no compression.
+
+
 ####   `[-t|-TileIndex] <tile_number>`
 
 Only decode tile with specified index. Index follows the JPEG2000 convention from top-left to bottom-right. By default all tiles are decoded.
@@ -289,6 +296,3 @@ Split output components into different files when writing to `PNM`.
 ####  `[-h|-help]` 
 
 Print a help message and exit.
-
-
-
