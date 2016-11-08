@@ -1,1 +1,1 @@
-http://imagecompression.info/test_images/
+The following [site](http://imagecompression.info/test_images/) contains high resolution images freely available to the public, in various colour formats and bit depths.
