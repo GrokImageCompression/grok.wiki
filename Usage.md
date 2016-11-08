@@ -269,8 +269,7 @@ Decoding area. Set the decoded area. By default the entire image is decoded.
 ####  `[-c|-Compression]` 
 
 Compress output image data. Currently, this flag is only applicable when output format is set
-to `TIF`, and the only supported value is 8, corresponding to COMPRESSION_ADOBE_DEFLATE compression
-for TIFF. Default: 0 - no compression.
+to `TIF`, and the only currently supported value is 8, corresponding to COMPRESSION_ADOBE_DEFLATE i.e. zip compression. Default: 0 - no compression.
 
 
 ####   `[-t|-TileIndex] <tile_number>`
