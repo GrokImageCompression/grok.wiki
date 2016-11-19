@@ -250,6 +250,11 @@ Output file. Required when using `[-i|-InputFile] option. Currently accepts BMP,
 
 Path to the folder where the compressed images are stored. Either this argument or the `[-i|-InputFile]` argument described above is required. When image files are in the same directory as the executable, this can be indicated by a dot `.` argument. When using this option, the output format must be specified using `[O|-OutFor]`. The output images are saved in the same folder.
 
+####   `[-a|-OutDir]` <output directory>
+
+Output directory where compressed files are stored. Only relevant when the `[-y|-ImgDir]` flag is set. Default: same directory as specified by `[-y|-ImgDir].
+
+
 ####   `[-O|-OutFor] <format>`
 
 Output format used to decompress the codestreams read from the directory specified with `[-y|-ImgDir]`. Required when `[-y|-ImgDir]` option is used. Currently accepts TIF, RAW, TGA, PGM, PPM, PNM, PGX and BMP format.
