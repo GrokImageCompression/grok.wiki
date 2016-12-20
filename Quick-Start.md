@@ -8,6 +8,7 @@
 `$ opj_compress -ImgDir FOO -OutDir BAR -OutFor jp2 -cinema2K 24`
 
 
+
 ## Decode
 
 ### decompress folder FOO of jp2 images, output to TIFF in folder BAR
