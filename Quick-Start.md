@@ -12,7 +12,7 @@
 ## Decode
 
 ### decompress folder FOO of jp2 images, output to TIFF in folder BAR
-`$ opj_decompress -ImgDir FOO -OutDir BAR`
+`$ opj_decompress -ImgDir FOO -OutFor tif -OutDir BAR`
 
 
 
