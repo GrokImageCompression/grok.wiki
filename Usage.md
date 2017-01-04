@@ -91,7 +91,8 @@ Progression order. The five progression orders are : LRCP, RLCP, RPCL, PCRL and 
 Cinema2K profile.This option generates a codes tream compliant with the DCI specifications for 2K resolution content. The value given is the frame rate, which can be either 24 or 48 fps. The main specifications of the JPEG 2000 Profile-3 (2K Digital Cinema Profile) are:
 
 * Image size = 2048 x 1080 (at least one of the dimensions should match 2048 x 1080)
-* Single tile * Wavelet transform levels = Maximum of 5
+* Single tile 
+* Wavelet transform levels = Maximum of 5
 * Wavelet filter = 9-7 filter
 * Codeblock size = 32 x 32
 * Precinct size = 128 x 128 (Lowest frequency sub-band), 256 x 256 (other sub-bands)
