@@ -284,7 +284,7 @@ Only decode tile with specified index. Index follows the JPEG2000 convention fro
 
 ####   `[-p|-Precision] <comp 0 precision>[C|S][,<comp 1 precision>[C|S][,...]]`
 
-Force the precision (bit depth) of components. There must be at least 1 value. There is no limit on the number of values (comma separated, last values ignored if too many values). If there are fewer values than components, the last value is used for the remaining components. If 'C' is specified (default), values are clipped. If 'S' is specified, values are scaled. A 0 value can be specified (meaning original bit depth).
+Force the precision (bit depth) of components. There must be at least 1 value. There is no limit on the number of values (comma separated, last values ignored if too many values). If there are fewer values than components, the last value is used for the remaining components. If `C` is specified (default), values are clipped. If `S` is specified, values are scaled. A 0 value can be specified (meaning original bit depth).
 
 ####   `[-f|-force-rgb]`
 
