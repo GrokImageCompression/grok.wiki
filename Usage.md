@@ -5,9 +5,11 @@
 
 ## Compression
 
-**Warning: RESET and BYPASS encode modes are broken at the moment for lossless encoding. Please do not use these encode modes for lossless encoding!**
+**WARNING: Please proceed with caution when using Grok for lossless encoding:**
 
-**Warning: Tiled encoding is broken at the moment for lossless encoding. Please do not use tiles for lossless encoding!**
+**RESET and BYPASS encode modes are broken at the moment for lossless encoding. Please do not use these encode modes for lossless encoding!**
+
+**Tiled encoding is broken at the moment for lossless encoding. Please do not use tiles for lossless encoding!**
 
 
 ### `opj_compress` ....
