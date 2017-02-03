@@ -7,6 +7,9 @@
 
 **Warning: RESET and BYPASS encode modes are broken at the moment for lossless encoding. Please do not use these encode modes for lossless encoding!**
 
+**Warning: Tiled encoding is broken at the moment for lossless encoding. Please do not use tiles for lossless encoding!**
+
+
 ### `opj_compress` ....
 
 This program reads in an image of a certain type and converts it to a JPEG 2000 file. `opj_compress` command line options are listed below:
