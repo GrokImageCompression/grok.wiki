@@ -1,5 +1,10 @@
 ## Large GIS Images
 
+
+### New Zealand Aerial Imagery (lossless option)
+
+https://data.linz.govt.nz/set/2-nz-aerial-imagery/
+
 ### Sentinel-2
 
 https://scihub.copernicus.eu/s2/#/home
