@@ -278,6 +278,9 @@ Decoding area. Set the decoded area. By default the entire image is decoded.
 Compress output image data. Currently, this flag is only applicable when output format is set
 to `TIF`, and the only currently supported value is 8, corresponding to COMPRESSION_ADOBE_DEFLATE i.e. zip compression. The `zlib` library must be available for this compression setting. Default: 0 - no compression.
 
+####  `[-L|-CompressionLevel]` 
+
+"Quality" of compression. Currently only implemented for `PNG` format. Default - `Z_BEST_COMPRESSION`
 
 ####   `[-t|-TileIndex] <tile_number>`
 
