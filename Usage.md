@@ -23,7 +23,7 @@ Number of threads used for T1 compression. Default is 8.
 
 Input file. Either this argument or the `[-y|-ImgDir]` argument described below is required. Valid input image extensions are BMP, PGM, PGX, PNG, PNM, PPM, RAW, RAWL, TGA, TIF. For PNG resp. TIF, one needs libpng resp. libtiff. Concerning the BMP format, the coder accepts 24 bits color images and 8 bits (RLE or no-RLE) images. TIF files can have up to 16 bits per component. With RAW or RAWL (RAW Little endian) images, the `[-F|-Raw]` parameter must be used (see below). In the case of raw images with a component depth value between 9 and 16 bits, each component's data must be stored on two bytes (RAW format assumes big endianness, RAWL assumes little endianness) When using this option, the output file must be specified using -`o`.
 
-Note: ICC profiles embedded in TIFF or PNG files will be read and stored in compressed file.
+Note: ICC profiles embedded in TIFF or PNG input files will be read and stored in compressed file.
 
 ####  `[-o|-OutputFile] <file>`
 
