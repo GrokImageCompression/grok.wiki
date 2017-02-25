@@ -7,7 +7,6 @@
 
 **WARNING: RESET and BYPASS encode modes are broken at the moment for lossless encoding. Please do not use these encode modes for lossless encoding!**
 
-
 ### `opj_compress` ....
 
 This program reads in an image of a certain type and converts it to a JPEG 2000 file. `opj_compress` command line options are listed below:
@@ -23,6 +22,8 @@ Number of threads used for T1 compression. Default is 8.
 ####  `[-i|-InputFile] <file>`
 
 Input file. Either this argument or the `[-y|-ImgDir]` argument described below is required. Valid input image extensions are BMP, PGM, PGX, PNG, PNM, PPM, RAW, RAWL, TGA, TIF. For PNG resp. TIF, one needs libpng resp. libtiff. Concerning the BMP format, the coder accepts 24 bits color images and 8 bits (RLE or no-RLE) images. TIF files can have up to 16 bits per component. With RAW or RAWL (RAW Little endian) images, the `[-F|-Raw]` parameter must be used (see below). In the case of raw images with a component depth value between 9 and 16 bits, each component's data must be stored on two bytes (RAW format assumes big endianness, RAWL assumes little endianness) When using this option, the output file must be specified using -`o`.
+
+Note: ICC profiles embedded in TIFF or PNG files will be read and stored in compressed file.
 
 ####  `[-o|-OutputFile] <file>`
 
@@ -240,6 +241,9 @@ Valid input image extensions are .j2k, .jp2, .j2c and .jpt
 Valid output image extensions are .bmp, .pgm, .pgx, .png, .pnm, .ppm, .raw, .tga, .tif .
 For PNG resp. TIF the library must have libpng resp. libtiff available.
 
+Note: If there is an embedded ICC profile in the input file, then profile will be stored in output file for
+TIFF and PNG formats. For other formats, the profile will be applied.
+
 #### `[-i|-InputFile] <file>`
 
 Input file. Either this argument or the `[a|-ImgDir]` argument described below is required. Valid input image extensions are J2K, JP2, JPC, JPT. When using this option output file must be specified using -o.
@@ -292,7 +296,7 @@ Force the precision (bit depth) of components. There must be at least 1 value. T
 
 ####   `[-f|-force-rgb]`
 
-Force output image color space to `RGB`.
+Force output image color space to `RGB`. For TIFF or PNG output formats, ICC profile will be applied in this case - normally ICC profile is simply stored in output file.
 
 ####   `[-u|-upsample]`
 
