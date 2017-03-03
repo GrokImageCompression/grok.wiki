@@ -108,9 +108,7 @@ obj5.jp2: JPEG 2000 Part 1 (JP2)
 
 pdf extraction (difficult)
 
-Sometimes the PDF comes from a fuzz engine. And the PDF itself is corrupted. So it is harder to extract the JP2 stream. In those case, you can use the pdf2jp2 command line tool (UNIX only) from openjpeg. You'll find it at:
-
-https://code.google.com/p/openjpeg/source/browse/trunk/tests/pdf2jp2.c
+Sometimes the PDF comes from a fuzz engine. And the PDF itself is corrupted. So it is harder to extract the JP2 stream. In those case, you can use the pdf2jp2 command line tool (UNIX only) from Grok. You'll find it [here](https://github.com/GrokImageCompression/grok/blob/master/tests/pdf2jp2.c).
 
 Of course you need to uncomment the line:
 
