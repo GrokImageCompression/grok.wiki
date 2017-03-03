@@ -2,7 +2,7 @@
 
 Conformance test images and specifications are freely available [here](https://www.itu.int/rec/T-REC-T.803-200211-I/en).
 
-These tests are hardcoded in tests/conformance/CMakeLists.txt and they return to the logic described in Standard (Part 4). The data is stored in OPJ_DATA_ROOT/input/conformance.
+These tests are hard-coded in tests/conformance/CMakeLists.txt and they return to the logic described in Standard (Part 4). The data is stored in OPJ_DATA_ROOT/input/conformance.
 
 ### Decoding
 
