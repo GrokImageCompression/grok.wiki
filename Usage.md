@@ -5,7 +5,7 @@
 
 ## Compression
 
-**WARNING: RESET and BYPASS encode modes are broken at the moment for lossless encoding. Please do not use these encode modes for lossless encoding!**
+**WARNING: BYPASS encode mode is broken at the moment for lossless encoding. Please do not use this encode mode for lossless encoding!**
 
 ### `opj_compress` ....
 
