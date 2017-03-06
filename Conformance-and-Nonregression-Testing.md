@@ -8,8 +8,8 @@ These tests are hard-coded in `tests/conformance/CMakeLists.txt` and they follow
 
 It is necessary to:
 
-*   Decode each file provided by the committee. These tests follow the template `ETS-CxPx-${filenameInput}-decode`
-*   Compare the extracted file with the file reference, using specified tolerances (Tables C1, C4, C6 and C7 version ISO / IEC 15444-4:2004). These tests follow the template `ETS-CxPx-${filenameInput}-compare2ref`
+*   decode each file provided by the committee. These tests follow the template `ETS-CxPx-${filenameInput}-decode`
+*   compare the extracted file with the file reference, using specified tolerances (Tables C1, C4, C6 and C7 version ISO / IEC 15444-4:2004). These tests follow the template `ETS-CxPx-${filenameInput}-compare2ref`
 
 There are also tests that compare the output with an uncompressed file baseline to ensure non-regression of the library for the conformance files. These test follow the template `CxPx-NR-${filenameInput}-compare2base`.
 
