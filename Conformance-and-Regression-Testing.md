@@ -43,7 +43,7 @@ Each file in the directory `GROK_DATA_ROOT/input/nonregression` is listed in `te
 
 ## Other Formats
 
-Grok test suite requires that the input is either a jp2 or a j2k. Sometimes a bug appears within an encapsulated stream in a DICOM or PDF file:
+Grok test suite requires that the input be in either `jp2` or `j2k` format. Sometimes a bug appears within an encapsulated stream in a DICOM or PDF file:
 
 ### DICOM extraction
 
