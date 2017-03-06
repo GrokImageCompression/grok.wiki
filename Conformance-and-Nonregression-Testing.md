@@ -1,4 +1,4 @@
-## Conformance testing
+## Conformance
 
 Conformance test images and specifications are freely available [here](https://www.itu.int/rec/T-REC-T.803-200211-I/en).
 
@@ -15,7 +15,7 @@ There are also tests that compare the output with an uncompressed file baseline 
 
 In addition, to ensure non-regression of the primary file, there are tests to dump the information in the main header to a text file. These tests follow the template `$ {NR} filenameInput-dump`. This text file produced is then compared with baseline, using the template `$ {NR} filenameInput compare_dump2base`.
 
-## Regression tests
+## Regression
 
 The main regression tests are stored in `/tests/nonregression/test_suite.ctest.in`. 
 
