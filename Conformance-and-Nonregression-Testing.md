@@ -114,4 +114,4 @@ Of course you need to uncomment the line:
 
 https://code.google.com/p/openjpeg/source/browse/trunk/tests/CMakeLists.txt#103
 
-To have it compiled on your machine. Enjoy!
+to have it compiled on your machine. Enjoy!
