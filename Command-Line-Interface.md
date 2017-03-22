@@ -139,7 +139,8 @@ EPH marker is added after each packet header. Default: no EPH.
 
 ####  `[-M|-Mode] <key value>`
 
-Switch modes. This option offers the possibility to use a mode switch during the encoding process. There are 6 modes switches:
+Non-default encode modes. There are 6 modes available:
+
 * BYPASS(LAZY) [1]
 * RESET [2]
 * RESTART(TERMALL) [4]
@@ -147,8 +148,8 @@ Switch modes. This option offers the possibility to use a mode switch during the
 * ERTERM(SEGTERM) [16] 
 * SEGMARK(SEGSYM) [32] 
 
-If more than one mode switch is used, the value between `[]` must be added. 
-Default: no mode switch.
+If more than one mode is used, the value between `[]` must be added. 
+Default: no mode.
 
     Example : RESTART(4) + RESET(2) + SEGMARK(32) => -M 38
 
