@@ -137,7 +137,7 @@ SOP marker is added before each packet. Default: no SOP.
 
 EPH marker is added after each packet header. Default: no EPH.
 
-####  `[-M|-Mode] <key value>`
+####  `[-M|-Mode] <value>`
 
 Non-default encode modes. There are 6 modes available:
 
