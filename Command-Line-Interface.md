@@ -155,8 +155,7 @@ Default: no mode.
 
 ####  `[-u|-TP] <R|L|C>`
 
-Divide packets of every tile into tile-parts.
-Division is made by grouping Resolutions (R), Layers (L) or Components (C).
+Divide packets of every tile into tile-parts. The division is made by grouping Resolutions (R), Layers (L) or Components (C). The type of division is specified by setting the single letter R, L, or C as the value for this flag.
 
 ####  `[-R|-ROI] c=<component index>,U=<upshifting value>`
 
