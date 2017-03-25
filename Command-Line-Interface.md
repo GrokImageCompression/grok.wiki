@@ -146,7 +146,7 @@ Non-default encode modes. There are 6 modes available:
 * ERTERM(SEGTERM) [16] 
 * SEGMARK(SEGSYM) [32] 
 
-If more than one mode is used, the value between `[]` must be added. 
+If more than one mode is used, the values between the brackets `[]` must be added. 
 Default: no mode.
 
     Example : RESTART(4) + RESET(2) + SEGMARK(32) => -M 38
