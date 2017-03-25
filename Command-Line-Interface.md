@@ -5,8 +5,6 @@
 
 ## Compression
 
-**WARNING: BYPASS encode mode is broken at the moment for lossless encoding. Please do not use this encode mode for lossless encoding!**
-
 ### `opj_compress` ....
 
 This program reads in an image of a certain type and converts it to a JPEG 2000 file. `opj_compress` command line options are listed below:
