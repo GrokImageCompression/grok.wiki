@@ -23,6 +23,14 @@ Regression tests are stored in `/tests/nonregression/test_suite.ctest.in`.
 
 These tests follow the template `$ NR-DEC-INPUT_FILENAME_NAME {} - $ {} IT_TEST_DEC-decode`
 
+Decoded images are check against MD5 checksums stored in `tests\nonregression\md5refs.txt` file.
+After source code changes, it may be necessary to manually update these registered MD5 checksums. 
+On windows, with Power Shell, the `Get-FileHash` command can be used:
+
+`PS> Get-FileHash FOO.tif -Algorithm MD5`
+
+Caveat: MD5 hash must be converted to lower case before pasting into `md5refs.txt`
+
 
 ### Encoding
 
