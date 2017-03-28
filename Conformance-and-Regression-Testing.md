@@ -25,9 +25,17 @@ These tests follow the template `$ NR-DEC-INPUT_FILENAME_NAME {} - $ {} IT_TEST_
 
 Decoded images are check against MD5 checksums stored in `tests\nonregression\md5refs.txt` file.
 After source code changes, it may be necessary to manually update these registered MD5 checksums. 
-On windows, with Power Shell, the `Get-FileHash` command can be used:
+
+On windows:
+
+With Power Shell, there is the `Get-FileHash` command:
 
 `PS> Get-FileHash FOO.tif -Algorithm MD5`
+
+Or one can use the `CertUtil` utility:
+
+`CertUtil -hashfile "${file}" MD5 >> output.txt`
+
 
 Caveat: MD5 hash must be converted to lower case before pasting into `md5refs.txt`
 
