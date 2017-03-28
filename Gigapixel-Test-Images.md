@@ -37,7 +37,7 @@ On the site, there is a grid of image titles at the bottom of the page:
 * select an image: this will launch a viewer in a second browser window
 * choose "Full Scale" to download image
 
-It is also possible to get a direct link to an image:
+It is also possible to get a direct link to an image, for example:
 
 [Example (1.3 GB single tile image)](http://hirise-pds.lpl.arizona.edu/PDS/RDR/ESP/ORB_011200_011299/ESP_011277_1825/ESP_011277_1825_RED.JP2)
 
