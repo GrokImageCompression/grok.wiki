@@ -1,5 +1,3 @@
-## Sample Command Line Arguments
-
 ## Encode
 
 #### lossless encode of single TIFF image (lossless is default)
