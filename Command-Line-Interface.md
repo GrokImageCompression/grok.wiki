@@ -209,21 +209,19 @@ in round robin scheduling.
 #### When only the input and output files are specified, the following default option values are used:
 
     Lossless compression
-    1 layer of quality
-    1 tile
-    Size of precinct 215 x 215 (means 1 precinct)
-    Size of code-block 64 x 64
-    Number of resolution (i.e. DWT decomposition level) : 6
-    No SOP marker in the codestream
-    No EPH marker in the codestream
-    No sub-sampling in x and y direction
-    No mode switch activated
-    Progression order : LRCP
-    No index file
-    No ROI upshifted
-    No offset of the origin of the image
-    No offset of the origin of the tiles
     Reversible DWT 5-3
+    Single quality layer
+    Single tile
+    Size of precinct: 2^15 x 2^15 (i.e. only 1 precinct)
+    Size of code block: 64 x 64
+    Number of resolutions (i.e. DWT decomposition levels + 1) : 6
+    No SOP marker in the code stream
+    No EPH marker in the code stream
+    Default encode mode
+    Progression order : LRCP
+    No ROI up-shifted
+    No offset of image origin
+    No offset of tile origin(s)
 
 ## Decompression
 
