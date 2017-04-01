@@ -1,6 +1,6 @@
 ### Notes
 
-* Square brackets contain short and long command line options, separated by a pipe.  Choose only one of the two options, and please do not use the square brackets in the actual command line.
+* Square brackets contain both short and long command line options, separated by a pipe.  Choose only one of the two options, and please do not use the square brackets in the actual command line.
 * Angular brackets indicate a flag value, and should not be used in the actual command line.
 
 ## Compression
