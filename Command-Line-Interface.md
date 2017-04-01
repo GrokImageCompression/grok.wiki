@@ -123,10 +123,6 @@ Example:
 
     -POC T1=0,0,1,5,3,CPRL/T1=5,0,1,6,3,CPRL
 
-####  `[-s|-Subsampling] <subX,subY>`
-
-Subsampling factor in X and Y direction, for all components. Currently, this option only enlarges the image canvas and does not not actually reduce the image size. Value higher than 2 can be a source of error ! Default: no subsampling.
-
 ####  `[-S|-SOP]`
 
 SOP marker is added before each packet. Default: no SOP.
