@@ -70,13 +70,13 @@ To install on a debian system, run:
 
 Easy case, single image:
 
-    $ gdcmraw corrupt.dcm output.j2k
+    $ gdcmraw -i corrupt.dcm -o output.j2k
     $ file output.j2k
     output.j2k: JPEG 2000 codestream
 
 While forbidden, it may happen that a JP2 file is contained instead of a JPEG 2000 codestream, so you will need to pay attention to the file extension for a clean test suite in Grok:
 
-    $ gdcmraw bogusjp2.dcm output.jp2
+    $ gdcmraw -i bogusjp2.dcm -o output.jp2
     $ file output.jp2
     output.jp2: JPEG 2000 Part 1 (JP2)
 
