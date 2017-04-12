@@ -118,10 +118,10 @@ The above case is easy since there is only a single object (object #5) to extrac
 
 ### PDF extraction (difficult)
 
-Sometimes the PDF comes from a fuzz engine. And the PDF itself is corrupted. So it is harder to extract the JP2 stream. In those case, you can use the `pdf2jp2` command line tool (UNIX only) from Grok. You'll find it [here](https://github.com/GrokImageCompression/grok/blob/master/tests/pdf2jp2.c).
+Sometimes the PDF comes from a fuzz engine and the PDF itself is corrupted. So it is harder to extract the JP2 stream. In this case, one can use the `pdf2jp2` command line tool from Grok. You'll find it [here](https://github.com/GrokImageCompression/grok/blob/master/tests/pdf2jp2.c).
 
 You will need to uncomment the line:
 
-     #add_executable(pdf2jp2 pdf2jp2.c)
+     #add_executable(pdf2jp2 pdf2jp2.cpp)
 
 [here](https://github.com/GrokImageCompression/grok/blob/master/tests/CMakeLists.txt) to have it compile on your machine. 
