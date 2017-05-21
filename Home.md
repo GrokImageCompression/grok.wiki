@@ -1,1 +1,1 @@
-# Welcome to the Grok WIKI !
+# Welcome to the Grok wiki !
