@@ -33,19 +33,19 @@ Benchmark results (16 threads, GDAL release build, Fedora 42):
 ## Documentation
 
 ### Command-Line Tools
-1. [grk_decompress](1.-grk_decompress) — Decompress JPEG 2000 to other formats
-2. [grk_compress](2.-grk_compress) — Compress images to JPEG 2000
-3. [grk_dump](3.-grk_dump) — Inspect JPEG 2000 file headers
+1. [grk_decompress](01.-grk_decompress) — Decompress JPEG 2000 to other formats
+2. [grk_compress](02.-grk_compress) — Compress images to JPEG 2000
+3. [grk_dump](03.-grk_dump) — Inspect JPEG 2000 file headers
 
 ### Guides
-4. [Cloud Storage / S3 Support](4.-Cloud-Storage) — AWS S3, Azure, GCS, ADLS, HTTP
-5. [Environment Variables](5.-Environment-Variables) — GRK_DEBUG, cloud config, and more
-6. [Language Bindings](6.-Language-Bindings) — Python, C#, Java, Rust
-7. [GDAL Integration](7.-GDAL-Integration) — JP2Grok driver
-8. [Async Decompression API](8.-Async-Decompression-API) — Swath-based tile retrieval for library users
+4. [Cloud Storage / S3 Support](04.-Cloud-Storage) — AWS S3, Azure, GCS, ADLS, HTTP
+5. [Environment Variables](05.-Environment-Variables) — GRK_DEBUG, cloud config, and more
+6. [Language Bindings](06.-Language-Bindings) — Python, C#, Java, Rust
+7. [GDAL Integration](07.-GDAL-Integration) — JP2Grok driver
+8. [Async Decompression API](08.-Async-Decompression-API) — Swath-based tile retrieval for library users
 
 ### Reference
-9. [Additional Test Images](9.-Additional-Test-Images)
+9. [Additional Test Images](09.-Additional-Test-Images)
 10. [Gigapixel Test Images](10.-Gigapixel-Test-Images)
 11. [JPEG 2000 Standard and Related Documents](11.-JPEG-2000-Standard-and-Related-Documents)
 
