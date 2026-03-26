@@ -11,7 +11,8 @@
 - **ICC color profiles, XML/IPTC/XMP/EXIF metadata**
 - **Color spaces** — Monochrome, sRGB, palette, YCC, extended YCC, CIELab, CMYK
 - **1–16 bit precision**
-- **I/O formats** — JPEG, PNG, BMP, TIFF, RAW, PNM, PAM, PGX
+- **MJ2 (Motion JPEG 2000)** — Multi-frame compress and decompress for `.mj2` containers, with per-sample C API
+- **I/O formats** — JPEG, PNG, BMP, TIFF, RAW, PNM, PAM, PGX, MJ2
 - **Language bindings** — Python, C#, Java (SWIG), Rust (bindgen)
 - **Platforms** — Linux (x86-64/AArch64), Windows, macOS, WebAssembly
 
@@ -39,15 +40,17 @@ Benchmark results (16 threads, GDAL release build, Fedora 42):
 
 ### Guides
 4. [Cloud Storage / S3 Support](04.-Cloud-Storage) — AWS S3, Azure, GCS, ADLS, HTTP
+
 5. [Environment Variables](05.-Environment-Variables) — GRK_DEBUG, cloud config, and more
 6. [Language Bindings](06.-Language-Bindings) — Python, C#, Java, Rust
 7. [GDAL Integration](07.-GDAL-Integration) — JP2Grok driver
 8. [Async Decompression API](08.-Async-Decompression-API) — Swath-based tile retrieval for library users
+9. [MJ2 (Motion JPEG 2000)](09.-MJ2-(Motion-JPEG-2000)) — Multi-frame compress/decompress CLI and C API
 
 ### Reference
-9. [Additional Test Images](09.-Additional-Test-Images)
-10. [Gigapixel Test Images](10.-Gigapixel-Test-Images)
-11. [JPEG 2000 Standard and Related Documents](11.-JPEG-2000-Standard-and-Related-Documents)
+10. [Additional Test Images](10.-Additional-Test-Images)
+11. [Gigapixel Test Images](11.-Gigapixel-Test-Images)
+12. [JPEG 2000 Standard and Related Documents](12.-JPEG-2000-Standard-and-Related-Documents)
 
 ## Quick Build
 
