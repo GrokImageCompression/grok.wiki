@@ -9,6 +9,7 @@
 - **Cloud storage** — Read JPEG 2000 files directly from AWS S3, Azure Blob, Google Cloud Storage, and Azure Data Lake via `/vsis3/`, `/vsiaz/`, `/vsigs/`, `/vsiadls/` paths
 - **Async/swath-based decompression** — Used by the [JP2Grok GDAL driver](https://github.com/GrokImageCompression/gdal) for streaming large images
 - **ICC color profiles, XML/IPTC/XMP/EXIF metadata**
+- **Transcode API** — Rewrite JP2 metadata boxes and inject TLM/PLT/SOP/EPH markers, truncate layers, strip resolutions, reorder progression — without full decompression
 - **Color spaces** — Monochrome, sRGB, palette, YCC, extended YCC, CIELab, CMYK
 - **1–16 bit precision**
 - **MJ2 (Motion JPEG 2000)** — Multi-frame compress and decompress for `.mj2` containers, with per-sample C API
@@ -51,6 +52,7 @@ Benchmark results (16 threads, GDAL release build, Fedora 42):
 10. [Additional Test Images](10.-Additional-Test-Images)
 11. [Gigapixel Test Images](11.-Gigapixel-Test-Images)
 12. [JPEG 2000 Standard and Related Documents](12.-JPEG-2000-Standard-and-Related-Documents)
+13. [Transcode API](13.-Transcode-API) — Rewrite JP2 boxes and codestream (TLM/PLT/SOP/EPH/layer/resolution/progression)
 
 ## Quick Build
 
