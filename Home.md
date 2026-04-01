@@ -52,7 +52,7 @@ Benchmark results (16 threads, GDAL release build, Fedora 42):
 10. [Additional Test Images](10.-Additional-Test-Images)
 11. [Gigapixel Test Images](11.-Gigapixel-Test-Images)
 12. [JPEG 2000 Standard and Related Documents](12.-JPEG-2000-Standard-and-Related-Documents)
-13. [Transcode API](13.-Transcode-API) — Rewrite JP2 boxes and codestream (TLM/PLT/SOP/EPH/layer/resolution/progression)
+13. [Transcode](13.-Transcode-API) — `grk_transcode` CLI tool and C API (TLM/PLT/SOP/EPH/layer/resolution/progression)
 
 ## Quick Build
 
