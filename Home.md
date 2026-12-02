@@ -21,11 +21,11 @@
 
 Benchmark results (16 threads, GDAL release build, Fedora 42):
 
-| Workflow                     | Grok (JP2Grok) | Kakadu (JP2KAK) | OpenJPEG     |
-|------------------------------|----------------|------------------|--------------|
-| Spot 6 (Network Storage)    | 35.17 s        | 344 s            | 85 s         |
-| Spot 6 (Local Storage)      | 26.92 s        | 30.57 s          | 52.09 s      |
-| Pleiades (Region)           | 0.74 s         | 1.41 s           | 4.28 s       |
+| Workflow                 | JP2Grok | JP2KAK  | JP2OpenJPEG |
+|--------------------------|---------|---------|-------------|
+| Spot 6 (Network Storage) | 35.17 s | 344 s   | 85 s        |
+| Spot 6 (Local Storage)   | 26.92 s | 30.57 s | 52.09 s     |
+| Pleiades (Region)        | 0.74 s  | 1.41 s  | 4.28 s      |
 
 ## Testing
 
